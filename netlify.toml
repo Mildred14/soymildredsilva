@@ -1,0 +1,7 @@
+# Netlify builds the site with this command and publishes the build folder.
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "20"
